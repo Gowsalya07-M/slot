@@ -1,5 +1,5 @@
 # Ex03 Time Table
-## Date:
+## Date:28/11/2026
 
 ## AIM
 To write a html webpage page to display your slot timetable.
@@ -24,9 +24,11 @@ Add your timetable using ```<td>``` tag.
 Execute the program using runserver command.
 
 ## PROGRAM
-
+Templates
+  Timetable.html
 
 ## OUTPUT
+<img width="1400" height="1075" alt="Weekly Class Timetable 2026–2027(1)" src="https://github.com/user-attachments/assets/b7a0ef48-6f83-4399-9e7f-9240a7393e19" />
 
 
 ## RESULT
